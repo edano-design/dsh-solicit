@@ -1,0 +1,49 @@
+{
+  "name": "dsh-solicit",
+  "version": "2.0.0",
+  "private": true,
+  "description": "请示体公文面板:把 DSH 的审批与提问窗口按 GB/T 9704—2012《党政机关公文格式》渲染为请示文书,红头、发文字号、拟办意见、领导批示、印章版记与 PDF 存档俱全。可在插件页开关;关闭后恢复 DSH 原生审批/提问窗口。",
+  "type": "module",
+  "main": "lib/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edano-design/dsh-solicit.git"
+  },
+  "homepage": "https://github.com/edano-design/dsh-solicit#readme",
+  "bugs": {
+    "url": "https://github.com/edano-design/dsh-solicit/issues"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "INSTALL.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT"
+}

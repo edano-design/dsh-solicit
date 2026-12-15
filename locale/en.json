@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Request memo panel",
+    "description": "Presents DSH approval and question prompts as Chinese official-document request memoranda in the GB/T 9704 layout, with red letterhead, document number, proposed options, instruction box, seal and PDF archive. Toggle it off on the Plugins page to restore DSH's native approval and question panels."
+  }
+}
