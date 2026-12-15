@@ -11,6 +11,7 @@ dsh-solicit/
 ├── cordis.patch.yml      insert 插件行（id: ui-solicit, name: dsh-solicit）
 ├── lib/index.js          宿主半体（空）
 ├── lib/client.js         浏览器 bundle（请示面板本体）
+├── lib/assets/           内置字体（仿宋_GB2312、方正小标宋简）
 ├── locale/zh.json        插件页标题/说明
 ├── locale/en.json        Plugins page title/description
 ├── icon.svg              插件图标
